@@ -1,0 +1,6 @@
+pyautogui
+pyperclip
+pynput
+fuzzywuzzy
+python-Levenshtein
+pywhatkit

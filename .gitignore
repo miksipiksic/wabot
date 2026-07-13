@@ -1,3 +1,15 @@
+# Virtual environments
 /venv
+/.venv
+pyvenv.cfg
+
+# IDE
 /.idea
 /.vscode
+
+# Python
+__pycache__/
+*.pyc
+
+# pywhatkit generated log (may contain phone numbers)
+PyWhatKit_DB.txt
